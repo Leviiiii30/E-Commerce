@@ -1,0 +1,74 @@
+{
+  "menu": [
+    {
+      "route": "shop.index",
+      "name": "Beranda",
+      "icon": "menu-icon icon-base bx bx-home-smile",
+      "slug": "shop.index",
+      "submenu": [
+        {
+          "route": "shop.index",
+          "url": "/shop",
+          "name": "Toko",
+          "slug": "shop.index",
+          "icon": "menu-icon icon-base bx bx-store"
+        }
+      ]
+    },
+    {
+      "name": "Kategori Produk",
+      "icon": "menu-icon icon-base bx bx-grid-alt",
+      "slug": "categories",
+      "submenu": [
+        {
+          "url": "/shop?category=Futsal",
+          "name": "Futsal",
+          "slug": "futsal",
+          "category": "Futsal",
+          "icon": "menu-icon icon-base bx bx-football"
+        },
+        {
+          "url": "/shop?category=Sepak%20Bola",
+          "name": "Sepak Bola",
+          "slug": "sepak-bola",
+          "category": "Sepak Bola",
+          "icon": "menu-icon icon-base bx bx-football"
+        },
+        {
+          "url": "/shop?category=Voli",
+          "name": "Voli",
+          "slug": "voli",
+          "category": "Voli",
+          "icon": "menu-icon icon-base bx bx-basketball"
+        },
+        {
+          "url": "/shop?category=Badminton",
+          "name": "Badminton",
+          "slug": "badminton",
+          "category": "Badminton",
+          "icon": "menu-icon icon-base bx bx-shield-quarter"
+        }
+      ]
+    },
+    {
+      "route": "profile.show",
+      "name": "Profil",
+      "icon": "menu-icon icon-base bx bx-user",
+      "slug": "profile.show",
+      "submenu": [
+        {
+          "route": "profile.show",
+          "name": "Lihat Profil",
+          "slug": "profile.show",
+          "icon": "menu-icon icon-base bx bx-user-circle"
+        },
+        {
+          "route": "profile.edit",
+          "name": "Edit Profil",
+          "slug": "profile.edit",
+          "icon": "menu-icon icon-base bx bx-edit"
+        }
+      ]
+    }
+  ]
+}

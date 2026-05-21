@@ -1,0 +1,26 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0" y1="0" x2="1920" y2="1080" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3b4a99" />
+      <stop offset="1" stop-color="#7b62d5" />
+    </linearGradient>
+    <radialGradient id="blobGradient1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(300 220) rotate(45) scale(380 380)">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.35" />
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="blobGradient2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1600 250) rotate(45) scale(260 260)">
+      <stop offset="0" stop-color="#f6f3ff" stop-opacity="0.25" />
+      <stop offset="1" stop-color="#f6f3ff" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="blobGradient3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(420 860) rotate(45) scale(320 320)">
+      <stop offset="0" stop-color="#8f7cfb" stop-opacity="0.35" />
+      <stop offset="1" stop-color="#8f7cfb" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bgGradient)" />
+  <circle cx="280" cy="220" r="260" fill="url(#blobGradient1)" />
+  <circle cx="1600" cy="260" r="190" fill="url(#blobGradient2)" />
+  <circle cx="420" cy="860" r="240" fill="url(#blobGradient3)" />
+  <circle cx="1350" cy="760" r="180" fill="rgba(255,255,255,0.08)" />
+  <circle cx="900" cy="480" r="120" fill="rgba(255,255,255,0.04)" />
+</svg>

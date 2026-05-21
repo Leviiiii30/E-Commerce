@@ -1,0 +1,31 @@
+<?php
+// Variables
+return [
+  "creatorName" => "AF TWO SPORTS",
+  "creatorUrl" => "https://aftwosports.local",
+  "templateName" => "AF TWO SPORTS",
+  "templateSuffix" => "Toko Perlatan Olahraga Online",
+  "templateVersion" => "1.0.0",
+  "templateFree" => true,
+  "templateDescription" => "Toko olahraga online terpercaya menjual berbagai perlatan olahraga berkualitas tinggi untuk semua kebutuhan olahraga Anda",
+  "templateKeyword" => "olahraga, perlatan olahraga, fitness, gym, outdoor, toko online",
+  "licenseUrl" => "https://aftwosports.local/license/",
+  "livePreview" => "http://localhost:8000/",
+  "productPage" => "http://localhost:8000/",
+  "support" => "http://localhost:8000/contact",
+  "adminTemplates" => "http://localhost:8000/",
+  "bootstrapDashboard" => "http://localhost:8000/",
+  "ogTitle" => "AF TWO SPORTS - Toko Perlatan Olahraga Online",
+  "ogImage" => "https://via.placeholder.com/1200x630?text=AF%20TWO%20SPORTS",
+  "ogType" => "product",
+  "documentation" => "http://localhost:8000/docs",
+  "repository" => "#",
+  "gitRepo" => "#",
+  "gitRepoAccess" => "#",
+  "githubFreeUrl" => "#",
+  "facebookUrl" => "https://www.facebook.com/aftwosports",
+  "twitterUrl" => "https://twitter.com/aftwosports",
+  "githubUrl" => "#",
+  "dribbbleUrl" => "#",
+  "instagramUrl" => "https://www.instagram.com/aftwosports"
+];
